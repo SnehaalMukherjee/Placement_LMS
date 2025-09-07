@@ -1,0 +1,12 @@
+fastapi[all]
+uvicorn[standard]
+mysql-connector-python
+pydantic
+python-dotenv
+sentence-transformers
+python-docx
+docx2pdf
+pandas
+openpyxl
+passlib[bcrypt]
+python-jose[cryptography]

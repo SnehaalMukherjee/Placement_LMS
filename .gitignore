@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Node
+node_modules/
+build/
+.pnp.*
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# VSCode
+.vscode/

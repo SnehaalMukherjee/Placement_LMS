@@ -1,0 +1,27 @@
+.applications-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.applications-table th,
+.applications-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.applications-table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #333;
+}
+
+.applications-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.applications-table tbody tr:hover {
+    background-color: #e9ecef;
+}
